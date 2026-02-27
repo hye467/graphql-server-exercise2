@@ -1,0 +1,13 @@
+type Comment {
+  id: ID!
+  body: String
+  postId: Int
+  likes: Int
+  user: User
+}
+
+type User {
+  id: ID!
+  username: String
+  fullName: String
+}
